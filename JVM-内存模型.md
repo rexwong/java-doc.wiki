@@ -36,6 +36,6 @@
 在NIO中，引入了一种基于通道和缓冲区的I/O方式，它可以使用native函数直接分配堆外内存，然后通过一个存储在java堆中的DirectByteBuffer对象作为这块内存的引用进行操作。
 **-XX:MaxDirectMemorySize**设置最大值，默认与java堆最大值一样。
 ```shell
--XX:MaxDirectMemorySize=10M -Xmx20M**
+-XX:MaxDirectMemorySize=10M -Xmx20M
 ```
 
